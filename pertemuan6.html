@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Challenge Tailwind</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="text-center py-6">
+    <h1 class="text-3xl font-bold text-blue-600">Tailwind CSS</h1>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex justify-center px-4">
+    <div class="bg-white rounded-xl shadow-lg p-6 max-w-4xl flex flex-col md:flex-row items-center gap-6">
+
+      <!-- Text -->
+      <div class="flex-1">
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">
+          Mobile Development
+        </h2>
+
+        <p class="text-gray-600 mb-4">
+          Muhammad Syauqi Waafi, Prodi Informatika, Kelas IF-04, NIM : 24.11.6161
+        </p>
+
+        <button
+          type="button"
+          class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+          klik sini bwang
+        </button>
+      </div>
+
+      <!-- Image -->
+      <div class="flex-1 h-64 md:h-auto">
+        <img
+          src="mbuh.jpg"
+          alt="Mobile Development"
+          class="w-full h-full object-cover rounded-lg">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <section class="mt-10 px-4">
+
+    <!-- Background Image Section -->
+    <div class="bg-[url('mbuhh2.jpg')] bg-cover bg-center text-white p-6 rounded-lg max-w-5xl mx-auto text-center relative overflow-hidden">
+
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <p class="relative z-10">
+        jangan lupa nafas
+      </p>
+
+    </div>
+
+    <!-- Text bawah -->
+    <div class="max-w-5xl mx-auto mt-6 text-center text-gray-700">
+      <p>
+        AMIKOM.
+      </p>
+    </div>
+
+  </section>
+
+</body>
+</html>
